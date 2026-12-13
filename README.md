@@ -84,6 +84,9 @@ resources/                source material with provenance: NEDO briefing PDF + b
 **Phase A (Autumn 2026): committee forming; outcomes, metrics, and testbed spec in draft.**
 
 2026-09-11 — the public channel is open: the [Post-Quantum Crypto Agility Competition](https://bgin.discourse.group/c/post-quantum-crypto-agility-competition/44) category on the BGIN Discourse carries the [launch](https://bgin.discourse.group/t/the-pqc-migration-prize-the-working-repository-is-open/1053), the [workshop series](https://bgin.discourse.group/t/workshop-series-w1-w6-sep-2026-feb-2027/1054) and the [committee nominations call](https://bgin.discourse.group/t/evaluation-committee-nominations-are-open/1055); the metrics and testbed calls follow in the week of 14 September. The [BGIN project hub](https://bgin-global.org/projects/pqc-migration) points here and at the category. Nominations are open by issue template.
+
+2026-12-12 — where things stand. The next working session is the [Post-Quantum Cryptography for Blockchains Workshop](https://ssresearch26.umbc.edu/call-for-papers/pqc-workshop/) at SSR 2026 in Baltimore on Sunday 13 December ([programme](workshops/W4-ssr-2026-12-13.md)): two peer-reviewed papers, four work-in-progress talks, a run of short talks, and two panels that draft the competition specification — technologies in scope, evaluation criteria and the questions still open. Everything in this repository is still draft v0: the committee roster is empty, no metric or scheme ruling has been adopted, and the only decision record is a proposal. [`workshops/ROADMAP.md`](workshops/ROADMAP.md) says what has happened against the plan, and lists what has been done and what the group still has to do to establish the competition. The workshop page gives February 2027 as the planned start for formal call text.
+
 Indicative calendar (all dates provisional until confirmed by organizers):
 
 | When | Owner | What |
@@ -93,8 +96,8 @@ Indicative calendar (all dates provisional until confirmed by organizers):
 | 2026 Oct 9–12 | Ethereum Foundation | Quantum Retreat (Cambridge) — specs & testbeds |
 | 2026 Oct 15–16 | BGIN Block 15 (Georgetown University Capitol Campus, Washington D.C.; hybrid) | PQC keynote 09:20; IKP PQC sessions 09:50–11:20 (resource estimates → judging criteria) and 11:30–13:00 (crypto agility and the NIST signature migration, with NIST participation) |
 | 2026 Oct 19–23 | CSS / BWS | Academic drafting of guidelines & criteria |
-| 2026 Dec 13 | SSR co-located workshop (Baltimore) | Formal call text targeted around this window |
-| 2027 Jan | METI/NEDO | Competition applications open (planned) |
+| 2026 Dec 13 | SSR co-located workshop (Baltimore) | Papers, work-in-progress talks and two panels; the competition specification is drafted ([programme](workshops/W4-ssr-2026-12-13.md)) |
+| 2027 Feb → | METI/NEDO | Formal call-for-proposal text planned from February 2027 (per the workshop page; the September plan said applications from January) |
 | 2027 Feb 8–12 | Academic (CoDecFin 2027 at FC'27, Barbados) | Workshop related to the competition; proposed special area *PQC Migration, Evaluation, and Crypto Agility* |
 | 2027 Sep | METI/NEDO | Application deadline (planned) |
 | 2027 Nov → 2028 mid | METI/NEDO / BGIN / testbed | Evaluation rounds; performance evaluation phase |
